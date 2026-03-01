@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hyein Kim</title>
+<meta name="description" content="UX Research · Product Management · AI + Education">
+<meta property="og:title" content="Hyein Kim — UX Research · Product · AI + Education">
+<meta property="og:description" content="Data Science & AI / Humanities at Taejae University. UX research, product strategy, and qualitative fieldwork across four countries.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◼</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --fg: #37352F;
+    --muted: #787774;
+    --light: #A4A4A0;
+    --bg: #FFFFFF;
+    --surface: #FAFAFA;
+    --border: #E9E9E7;
+    --tag-blue: #D3E5EF;
+    --tag-green: #DBEDDB;
+    --tag-purple: #E8DEEE;
+    --tag-orange: #FADEC9;
+    --tag-pink: #F5E0E9;
+    --tag-gray: #E3E2E0;
+    --sans: 'IBM Plex Sans', -apple-system, sans-serif;
+    --serif: 'IBM Plex Serif', Georgia, serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: var(--sans);
+    color: var(--fg);
+    background: var(--bg);
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--tag-blue); }
+  .page { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+
+  .header { margin-bottom: 40px; }
+  .header h1 { font-family: var(--serif); font-size: 32px; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 6px; }
+  .header .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 12px; }
+  .header .links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; }
+  .header .links a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--border); transition: border-color 0.15s; }
+  .header .links a:hover { border-color: var(--fg); }
+  .header .links span { color: var(--light); }
+
+  .section { margin-bottom: 40px; }
+  .section-title { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 14px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+
+  .intro { font-size: 15px; line-height: 1.75; }
+  .intro strong { font-weight: 600; }
+  .dimmed { color: var(--muted); }
+
+  .tag { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 7px; border-radius: 3px; margin-right: 4px; margin-bottom: 4px; }
+  .tag.blue { background: var(--tag-blue); color: #1B6A8A; }
+  .tag.green { background: var(--tag-green); color: #2B6B2B; }
+  .tag.purple { background: var(--tag-purple); color: #6B3FA0; }
+  .tag.orange { background: var(--tag-orange); color: #9A5B13; }
+  .tag.pink { background: var(--tag-pink); color: #8E3A5E; }
+  .tag.gray { background: var(--tag-gray); color: #55544E; }
+
+  /* Experience */
+  .exp-item { padding: 18px 0; border-bottom: 1px solid var(--border); }
+  .exp-item:first-child { border-top: 1px solid var(--border); }
+  .exp-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 4px; flex-wrap: wrap; }
+  .exp-title { font-weight: 600; font-size: 15px; }
+  .exp-date { color: var(--muted); font-size: 13px; flex-shrink: 0; }
+  .exp-context { color: var(--muted); font-size: 14px; margin-bottom: 6px; }
+  .exp-body { font-size: 14px; line-height: 1.7; }
+  .exp-body li { margin-bottom: 3px; margin-left: 18px; }
+  .exp-tags { margin-top: 6px; }
+  .exp-photo { margin-top: 12px; border-radius: 6px; overflow: hidden; background: var(--surface); height: 160px; display: flex; align-items: center; justify-content: center; }
+  .exp-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .exp-photo .ph { font-size: 12px; color: var(--light); }
+
+  /* Project cards */
+  .projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .project-card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; transition: border-color 0.2s, box-shadow 0.2s; }
+  .project-card:hover { border-color: #D0D0CC; box-shadow: 0 2px 12px rgba(0,0,0,0.04); }
+  .project-img { width: 100%; height: 180px; background: var(--surface); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .project-img img { width: 100%; height: 100%; object-fit: cover; }
+  .project-img .ph { font-size: 12px; color: var(--light); text-align: center; padding: 16px; }
+  .project-info { padding: 20px; }
+  .project-info h3 { font-size: 16px; font-weight: 600; margin-bottom: 2px; }
+  .project-meta { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+  .project-desc { font-size: 13.5px; line-height: 1.7; color: var(--fg); margin-bottom: 10px; }
+  .project-links { margin-top: 10px; }
+  .project-link { display: inline-block; font-size: 13px; font-weight: 500; color: #2EAADC; text-decoration: none; margin-right: 14px; border-bottom: 1px solid transparent; transition: border-color 0.15s; }
+  .project-link:hover { border-bottom-color: #2EAADC; }
+
+  .pub { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+  .pub:first-child { border-top: 1px solid var(--border); }
+  .pub-title { font-weight: 500; }
+  .pub-meta { color: var(--muted); font-size: 13px; }
+
+  .info-table { width: 100%; font-size: 14px; border-collapse: collapse; }
+  .info-table td { padding: 6px 0; vertical-align: top; border-bottom: 1px solid var(--border); }
+  .info-table td:first-child { color: var(--muted); width: 140px; font-size: 13px; padding-right: 16px; }
+
+  .skills-row { display: grid; grid-template-columns: 140px 1fr; font-size: 14px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+  .skills-row:first-child { border-top: 1px solid var(--border); }
+  .skills-label { color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 640px) {
+    .page { padding: 32px 16px 64px; }
+    .projects-grid { grid-template-columns: 1fr; }
+    .exp-head { flex-direction: column; gap: 2px; }
+    .skills-row { grid-template-columns: 1fr; gap: 2px; }
+    .info-table td:first-child { width: 110px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <h1>Hyein Kim</h1>
+    <div class="subtitle">UX Research · Product Management · AI + Education</div>
+    <div class="links">
+      <a href="/cdn-cgi/l/email-protection#6a020b0404135b5b585c2a1e0b0f000b0f440b09440118"><span class="__cf_email__" data-cfemail="d9b1b8b7b7a0e8e8ebef99adb8bcb3b8bcf7b8baf7b2ab">[email&#160;protected]</span></a>
+      <span>·</span>
+      <a href="https://www.linkedin.com/in/hyein-kim-korea2022/" target="_blank">LinkedIn</a>
+      <span>·</span>
+      <a href="https://cozyspaceofhyein.substack.com/" target="_blank">Substack</a>
+      <span>·</span>
+      <span style="color:var(--muted)">NYC / SF · Summer 2026</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="section">
+    <div class="section-title">About</div>
+    <div class="intro">
+      Data Science & AI / Humanities double major at <strong>Taejae University</strong> (Class of '27) — a 50-student global micro-university where students rotate through six cities over four years: Seoul → Tokyo → San Francisco → New York → Beijing → Shenzhen. Currently visiting at <strong>Pace University, NYC</strong>. Previously at University of San Francisco.<br><br>
+      <span class="dimmed">I work at the intersection of UX research, product, and AI — with a focus on how people actually learn, decide, and interact with intelligent tools. Background combines qualitative fieldwork across four countries, hands-on product building, and academic research in AI-education systems.</span>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Experience</div>
+
+    <div class="exp-item">
+      <div class="exp-head">
+        <span class="exp-title">Campus Strategist — Perplexity</span>
+        <span class="exp-date">Jan – Jul 2025</span>
+      </div>
+      <div class="exp-context">AC.KR Project Lead — scaled Perplexity Pro across Korean universities</div>
+      <div class="exp-body">
+        <ul>
+          <li>Pitched to APAC leadership, coordinated rollout across <strong>244 universities</strong>. Conducted user interviews, identified adoption friction, proposed product fixes.</li>
+          <li>Hosted AI Student Meetup (70+ participants) with Perplexity executives — bridging real user feedback to product decisions.</li>
+        </ul>
+      </div>
+      <div class="exp-tags">
+        <span class="tag orange">Product Growth</span>
+        <span class="tag green">User Research</span>
+        <span class="tag purple">Stakeholder Mgmt</span>
+      </div>
+      <div style="margin-top:12px; display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+        <div class="exp-photo" style="margin-top:0;">
+          <img src="./images/perplexity-1.jpg" alt="Perplexity">
+        </div>
+        <div class="exp-photo" style="margin-top:0;">
+          <img src="./images/perplexity-2.jpg" alt="Perplexity">
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-head">
+        <span class="exp-title">UX Research Intern — Paraparas (Voice AI Startup)</span>
+        <span class="exp-date">May – Jun 2025</span>
+      </div>
+      <div class="exp-context">Early-stage startup building AI meeting tools · CEO with PhD in Cognitive Science, engineers from US/China/Italy</div>
+      <div class="exp-body">
+        <ul>
+          <li>User testing of AI meeting tools across international conferences and university settings. Competitive analysis of tools like Granola, Tiro, etc.</li>
+        </ul>
+      </div>
+      <div class="exp-tags">
+        <span class="tag green">User Testing</span>
+        <span class="tag orange">Startup</span>
+        <span class="tag purple">Cross-cultural UX</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="section-title">Projects</div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-img">
+          <img src="./images/auif.jpg" alt="Yale-NUS field study">
+        </div>
+        <div class="project-info">
+          <h3>Asian University Innovation Fellowship</h3>
+          <div class="project-meta">Taejae → Yale-NUS College, Singapore · Feb 2024</div>
+          <div class="project-desc">
+            Week-long field study at Yale-NUS. Conducted 12+ semi-structured interviews with founding professors, students, startup CEOs. Synthesized 50+ pages into 6 policy proposals — multiple adopted into curriculum.
+          </div>
+          <div>
+            <span class="tag green">Field Research</span>
+            <span class="tag pink">Policy Design</span>
+            <span class="tag green">UX Research</span>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://docs.google.com/document/d/1L-95G-7flTadRewu_8LjuK1qBIBH4Ato/edit?usp=sharing&ouid=104520195230297753348&rtpof=true&sd=true" target="_blank">Final Report (50p) ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img">
+          <img src="./images/website-redesign.jpg" alt="Website redesign">
+        </div>
+        <div class="project-info">
+          <h3>University Website Redesign</h3>
+          <div class="project-meta">Taejae University · 4-person team, 10-day sprint · Dec 2024</div>
+          <div class="project-desc">
+            Persona-based audit + benchmarking (Minerva, Yale-NUS, ASU, Harvard). Restructured navigation (12+ tabs → 5), redesigned Academics & Admissions, built working prototypes for leadership presentation.
+          </div>
+          <div>
+            <span class="tag green">UX Research</span>
+            <span class="tag orange">Product Strategy</span>
+            <span class="tag blue">Prototyping</span>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://cozyspaceofhyein.substack.com/p/our-user-centered-journey-to-a-better" target="_blank">Process Blog ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PUBLICATIONS -->
+  <div class="section">
+    <div class="section-title">Publications</div>
+    <div class="pub">
+      <div class="pub-title">From Tools to Teammates: Pedagogical Architectures for Situated Sensemaking</div>
+      <div class="pub-meta">AIED 2026 Blue Sky (submitted) · Author</div>
+    </div>
+    <div class="pub">
+      <div class="pub-title">Ethical Assessment Framework for MLOps Platforms</div>
+      <div class="pub-meta">AIES 2026 (targeting) · First Author · USF Center for AI & Data Ethics</div>
+    </div>
+    <div class="pub">
+      <div class="pub-title">Seamless Kitchen: Multimodal Cooking Support for the Visually Impaired</div>
+      <div class="pub-meta">MITA 2025, Jeju · Peer-reviewed · Co-Author</div>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <table class="info-table">
+      <tr>
+        <td>2023 – 2027</td>
+        <td><strong>Taejae University</strong> — B.A. Data Science & AI / Humanities · GPA 4.18/4.5<br><span class="dimmed">Global rotation: Seoul → Tokyo → SF → NYC → Beijing → Shenzhen</span></td>
+      </tr>
+      <tr>
+        <td>Jan 2026 –</td>
+        <td>Visiting Student, <strong>Pace University</strong>, New York</td>
+      </tr>
+      <tr>
+        <td>Sep – Dec 2025</td>
+        <td>Visiting Student, <strong>University of San Francisco</strong></td>
+      </tr>
+      <tr>
+        <td>Mar 2025</td>
+        <td><strong>OST Sustainability Fellowship</strong> — Oxford University<br><span class="dimmed">9-day fellowship (Oxford–Stanford–Taejae). Dialogues at Chatham House, London Stock Exchange, The Economist. 2 policy essays for Korea's National Council for Sustainable Development.</span></td>
+      </tr>
+      <tr>
+        <td>2022 – 2023</td>
+        <td><strong>Korea University</strong> — B.A. Business Administration (transferred)<br><span class="dimmed">Software startup club: HTML/CSS/JS, hackathons, prototype builds.</span></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skills-row">
+      <div class="skills-label">Research</div>
+      <div>Qualitative interviewing, user testing, thematic analysis, persona development, survey design, field ethnography</div>
+    </div>
+    <div class="skills-row">
+      <div class="skills-label">Product</div>
+      <div>Cross-functional coordination, stakeholder management, program design, user journey mapping</div>
+    </div>
+    <div class="skills-row">
+      <div class="skills-label">Technical</div>
+      <div>Python, SQL/PostgreSQL, Figma, Streamlit, Plotly, GPT-4/RAG, Prompt Engineering</div>
+    </div>
+    <div class="skills-row">
+  
